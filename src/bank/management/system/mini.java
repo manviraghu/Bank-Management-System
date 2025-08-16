@@ -31,7 +31,7 @@ public class mini extends JFrame implements ActionListener {
 
         try{
 
-            Con c = new Con();
+            Connect c = new Connect();
             ResultSet resultSet = c.statement.executeQuery("select * from login where pin = '"+pin+"'");
 
             while(resultSet.next()){
@@ -44,7 +44,7 @@ public class mini extends JFrame implements ActionListener {
          try{
 
 
-             Con c = new Con();
+             Connect c = new Connect();
              ResultSet resultSet = c.statement.executeQuery("Select * from bank where pin = '"+pin+"'");
              int balance = 0;
              while (resultSet.next()) {
